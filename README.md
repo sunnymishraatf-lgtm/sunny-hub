@@ -1,19 +1,25 @@
-# ☀️ sunny.hub
+# 🪐 Planet Jumping — sunny.hub
 
-Sunny Mishra's personal hub — native Android apps, AI projects, and everything shipped.
+Sunny Mishra's personal hub — a single-page cinematic space-portal experience.
 
 **Live:** https://sunnymishraatf-lgtm.github.io/sunny-hub/
 
-## How it works
+## What it is
 
-The whole site renders from [`data.js`](data.js). To add something new, just add an entry:
+One self-contained `index.html` (inline CSS/JS, no libraries, no build step): a Mars
+preloader, canvas-masked fake-3D portal with pointer tilt, a custom cursor, and a
+Mars → Earth → Venus travel chain with Mercury as the terminal portal image. Media
+loads from remote CDN assets; page chrome stays visible if they fail.
 
-- **APPS** — `{ name, tagline, description, version, size, icon, download, source, featured }`
-- **GAMES** — `{ name, tagline, description, icon, play, featured }` (play = path like `games/neon-hover/`)
-- **PROJECTS** — `{ name, description, tags, repo, demo }`
-- **LINKS** — `{ label, url, icon }`
+## Structure
 
-No build step. No frameworks. Edit, commit, push — GitHub Pages serves it.
+- `index.html` — the whole experience (this is the page GitHub Pages serves)
+- `games/neon-hover/` — the playable Neon Hover game, still live at `/games/neon-hover/`
+- `v2/` — the earlier experimental design, kept for reference only (not linked)
+
+The previous data-driven site (data.js/app.js/styles.css) was replaced by this redesign;
+it remains in git history. To edit the portal, facts, or planet list, edit `index.html`
+directly — everything lives there.
 
 ## Local preview
 
